@@ -1,0 +1,20 @@
+spring:
+  jpa:
+    show-sql: false
+    properties:
+      hibernate:
+        jdbc:
+          lob:
+            non_contextual_creation: true
+
+server:
+  error:
+    include-stacktrace: never
+    include-message: always
+
+logging:
+  level:
+    root: WARN
+    com.tithitrack: INFO
+    org.springframework.web: WARN
+    org.hibernate: WARN
